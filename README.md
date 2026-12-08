@@ -141,18 +141,6 @@ TukanGaTakut/
 
 ---
 
-## 🔐 Lisensi & Hak Akses
-
-```
-Dilisensikan kepada : Pemerintah Kabupaten Blitar
-ID Lisensi          : D9BD0DE4
-Pengelola           : Anggaran © BPKAD Kabupaten Blitar
-```
-
-> ⚠️ Aplikasi ini merupakan **perangkat lunak milik Pemerintah Kabupaten Blitar**.  
-> Penggunaan, penggandaan, atau distribusi tanpa izin dari BPKAD Kabupaten Blitar dilarang.
-
----
 
 ## 👨‍💻 Pengembang
 
