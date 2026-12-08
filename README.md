@@ -1,6 +1,6 @@
 # Tukan Ga Takut
 Tools Perhitungan Gaji Tahun Berikut
-# <img src="https://img.shields.io/badge/SI%20Ga%20Takut-Sistem%20Gaji%20Tahun%20Berikut-2ea44f?style=for-the-badge" />
+# <img src="https://img.shields.io/badge/Tukan%20Ga%20Takut-Tools%20Perhitungan Gaji%20Tahun%20Berikut-2ea44f?style=for-the-badge" />
 
 <div align="center">
 
