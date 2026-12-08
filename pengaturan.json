@@ -1,0 +1,19 @@
+{
+ "naik_pns": "0",
+ "naik_pppk": "0",
+ "naik_tunj": "0",
+ "naik_dprd": "0",
+ "bulan_naik": "Jan",
+ "bulan_thr": "Mar",
+ "bulan_g13": "Jun",
+ "cpns_bulan": "12",
+ "thr_on": true,
+ "g13_on": true,
+ "pppk_kgb": false,
+ "pensiun_on": true,
+ "override": {},
+ "item_naik": {},
+ "item_override": {},
+ "source": "db",
+ "excel_paths": []
+}
