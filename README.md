@@ -163,6 +163,6 @@ Kabupaten Blitar, Jawa Timur
 
 <div align="center">
 
-*SI Ga Takut — Proyeksi Gaji Lebih Akurat, Anggaran Lebih Terencana*
+*Tukan Ga Takut — Proyeksi Gaji Lebih Akurat, Anggaran Lebih Terencana*
 
 </div>
