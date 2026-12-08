@@ -44,7 +44,7 @@ Dikembangkan oleh **BPKAD Kabupaten Blitar**
 ### Dashboard Utama
 <img src="https://github.com/ariezonaasli/Tukan-Ga-Takut/blob/main/DASHBOARD.jpg" width="800"/>
 
-> Menampilkan ringkasan data: **10.414 pegawai aktif**, data dasar **Database Oktober 2026**, dan **1.687 PPPK paruh waktu**.
+> Menampilkan ringkasan data
 
 ### Modul Perhitungan Gaji
 <img src="https://github.com/ariezonaasli/Tukan-Ga-Takut/blob/main/MENU.jpg" width="800"/>
